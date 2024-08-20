@@ -97,7 +97,14 @@ jobs:
         echo "Repository: ${{ github.repository }}"
         echo "Event that triggered workflow: ${{ github.event_name }}"
 ```
+![](https://1drv.ms/i/c/ff7fb225f0498aed/ESsVj3wmguRMlOobVaCoQegBaeNtXGQ2wNrBH8U4tSWPFw?e=xNTKYW)
 
+- Pushed changes to the repository to trigger the workflow. 
+- Verified successful workflow execution using the self-hosted runners.
+
+# 7.Monitor and Debug Objective: 
+- Monitor the performance and debug any issues with the runners. 
+- Steps: Used `kubectl` logs to monitor runner pods. Checked for any errors or issues in the logs and resolved them promptly.
 
 
 

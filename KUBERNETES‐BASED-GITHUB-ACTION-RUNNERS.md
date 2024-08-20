@@ -65,8 +65,38 @@ Steps:
 -Verified that the runners appeared in the repository's "Actions" settings under "Self-hosted runners."
 
 -Confirmed that the runners were in a ready state, waiting for jobs.
+
 ![](https://1drv.ms/i/c/ff7fb225f0498aed/EThnh1FmG_lHp8obGJ5DEFQB1JIQEgSoS5kXoqDvdqVBbA?e=qkkU0j)
 
+## Testing and Validation
+# 6. Created and Ran Workflows using runner scale sets
+- Objective: Created and ran a workflow in the GitHub repository to use the configured runner scale sets.
+Steps:
+- Created a workflow file in your repository with the runs-on value matching the installation name(github-actions):
+```
+name: Actions Runner Controller Demo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  Explore-GitHub-Actions:
+    runs-on: github-actions
+    steps:
+    - uses: actions/checkout@v2
+    - name: Run a one-line script
+      run: echo "This job is now running on a self-hosted runner!"
+    - name: Run multi-line script
+      run: |
+        echo "Runner name: ${{ runner.name }}"
+        echo "Runner OS: ${{ runner.os }}"
+        echo "Repository: ${{ github.repository }}"
+        echo "Event that triggered workflow: ${{ github.event_name }}"
+```
 
 
 

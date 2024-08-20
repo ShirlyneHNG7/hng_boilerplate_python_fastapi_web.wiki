@@ -66,7 +66,9 @@ Steps:
 
 -Confirmed that the runners were in a ready state, waiting for jobs.
 
-![](https://1drv.ms/i/c/ff7fb225f0498aed/EThnh1FmG_lHp8obGJ5DEFQB1JIQEgSoS5kXoqDvdqVBbA?e=qkkU0j)
+![hngsc1](https://github.com/user-attachments/assets/b4456276-be6d-4108-8e13-6131fd29d43b)
+![hngsc6](https://github.com/user-attachments/assets/1afd5f03-1dc0-4c0d-974e-61f2d3d176f0)
+
 
 ## Testing and Validation
 # 6. Created and Ran Workflows using runner scale sets
@@ -97,7 +99,7 @@ jobs:
         echo "Repository: ${{ github.repository }}"
         echo "Event that triggered workflow: ${{ github.event_name }}"
 ```
-![](https://1drv.ms/i/c/ff7fb225f0498aed/ESsVj3wmguRMlOobVaCoQegBaeNtXGQ2wNrBH8U4tSWPFw?e=xNTKYW)
+![hngsc6](https://github.com/user-attachments/assets/1afd5f03-1dc0-4c0d-974e-61f2d3d176f0)
 
 - Pushed changes to the repository to trigger the workflow. 
 - Verified successful workflow execution using the self-hosted runners.

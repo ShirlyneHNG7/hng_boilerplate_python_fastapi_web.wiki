@@ -104,8 +104,9 @@ jobs:
 
 # 7.Monitor and Debug Objective: 
 - Monitor the performance and debug any issues with the runners. 
-- Steps: Used `kubectl` logs to monitor runner pods. Checked for any errors or issues in the logs and resolved them promptly.
+- Steps: Used `kubectl logs` to monitor runner pods. Checked for any errors or issues in the logs and resolved them promptly.
 
+# 8 
 
 
 

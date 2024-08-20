@@ -14,6 +14,8 @@ Objective: Use an existing Kubernetes cluster (AWS EKS) for deploying the GitHub
 Steps:
 -Configured AWS CLI with appropriate IAM credentials.
 -Created an EKS cluster by creating a file `cluster-config.yaml` with the following content:
+![hngsc1](https://github.com/user-attachments/assets/9888b09c-4a8b-46a5-b6d5-3241e770ea9c)
+![](https://1drv.ms/i/c/ff7fb225f0498aed/EThnh1FmG_lHp8obGJ5DEFQB1JIQEgSoS5kXoqDvdqVBbA?e=7UPUrT)
 ```
 apiVersion: eksctl.io/v1alpha5
 kind: ClusterConfig

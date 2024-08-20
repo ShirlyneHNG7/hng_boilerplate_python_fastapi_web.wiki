@@ -65,7 +65,6 @@ Steps:
 -Verified that the runners appeared in the repository's "Actions" settings under "Self-hosted runners."
 
 -Confirmed that the runners were in a ready state, waiting for jobs.
-
 ![](https://1drv.ms/i/c/ff7fb225f0498aed/EThnh1FmG_lHp8obGJ5DEFQB1JIQEgSoS5kXoqDvdqVBbA?e=gkLpku)
 
 

@@ -67,8 +67,6 @@ Steps:
 -Confirmed that the runners were in a ready state, waiting for jobs.
 
 ![hngsc1](https://github.com/user-attachments/assets/b4456276-be6d-4108-8e13-6131fd29d43b)
-![hngsc6](https://github.com/user-attachments/assets/1afd5f03-1dc0-4c0d-974e-61f2d3d176f0)
-
 
 ## Testing and Validation
 # 6. Created and Ran Workflows using runner scale sets
@@ -108,7 +106,30 @@ jobs:
 - Monitor the performance and debug any issues with the runners. 
 - Steps: Used `kubectl logs` to monitor runner pods. Checked for any errors or issues in the logs and resolved them promptly.
 
-# 8 
+# 8.Scalability Testing
+- Objective: Ensure that the runners scale based on the number of workflows.
+Steps:
+- Simulated multiple workflow triggers to test auto-scaling.
+- Observed that additional runner pods were created as needed, ensuring scalable processing of workflows.
+
+## Issues Faced and Resolutions
+- Issue: Delays in runner registration with GitHub.
+-Resolution: Adjusted the network configuration in EKS to ensure stable connectivity with GitHub's API.
+
+-Issue: Insufficient permissions for the IAM role.
+-Resolution: Updated the IAM role policy to include necessary EKS management and S3 access permissions.
+
+-Issue: Scaling issues with the runners during high workload.
+-Resolution: Increased the resource limits for the runner pods and fine-tuned the autoscaling settings.
+
+# Conclusion
+The self-hosted GitHub Actions runners were successfully set up and configured on the AWS EKS cluster using the GitHub Actions Runner Controller. The runners were verified to process workflows correctly and scale based on demand. The process demonstrated proficiency in managing Kubernetes-based CI/CD environments and highlighted the importance of careful configuration and monitoring to ensure smooth operation.
+
+## Deliverables
+- Kubernetes Manifests: Attached YAML file for the Runner Controller and Runner Deployment.
+- Documentation: This report serves as detailed documentation of the setup process.
+- Workflow Examples: Example GitHub Actions workflows used in testing.
+- Verification: Screenshots and logs from successful workflow runs are included.
 
 
 

@@ -1,0 +1,1 @@
+In order to successfully execute the intricate workflows involved in the HNG internship program, a strong and scalable CI/CD pipeline environment is ensured by this setup.
